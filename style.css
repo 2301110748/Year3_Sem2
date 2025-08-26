@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    background-color: rgb(208, 244, 235);
+}
+
+.hacker{
+    container: 30px;
+    margin: 50px;
+    padding: 40px;
+    background-color: rgb(255, 240, 240);
+    border-radius: 60px;
+}
+.hipster{
+    container: 30px;
+    margin: 50px;
+    padding: 40px;
+    background-color: rgb(236, 255, 250);
+    border-radius: 60px;
+}
+.hustler{
+    container: 30px;
+    margin: 50px;
+    padding: 40px;
+    background-color: rgb(255, 252, 240);
+    border-radius: 60px;
+}
+.container img{
+    border-radius: 50px;
+    size: 40px;
+}
+h2{
+    margin: 50px;
+    font-size: 30px;
+    align-self: center;
+}
+p{
+    margin: 30px;
+    font-size: medium;
+    color: rgb(158, 69, 6);
+}
+button{
+    margin: 30px;
+    padding: 10px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    font-size: medium;
+    color: rgb(158, 69, 6);
+    cursor: pointer;
+}
